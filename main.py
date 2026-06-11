@@ -2,8 +2,8 @@ import numpy as np
 import pyopencl as cl
 import time
 
-n = 1000000
-local_size = 256
+n = 1000
+local_size = 512
 
 a = np.random.rand(n).astype(np.float32)
 b = np.random.rand(n).astype(np.float32)
